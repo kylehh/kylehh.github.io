@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "终将成为你"
-subtitle: "やがて君になる / 仲谷鳰"
+subtitle: "仲谷鳰"
 date: 2026-10-18
 header-img: "img/home-bg-o.jpg"
 tags: [书]

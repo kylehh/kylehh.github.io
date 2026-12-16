@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "哈利波特与死亡圣器"
-subtitle: "Harry Potter and the Deathly Hallows"
+subtitle: "JK Rowling"
 date: 2026-12-21
 header-img: "img/home-bg-o.jpg"
 tags: [书]
